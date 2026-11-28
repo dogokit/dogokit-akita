@@ -12,6 +12,10 @@ Docs:
 - [Cursor Docs](https://docs.cursor.com)
 - [Model Context Protocol - Cursor Docs](https://docs.cursor.com/context/model-context-protocol)
 
+## Rules
+
+Cursor reads [AGENTS.md](../AGENTS.md) as project rules. This repo keeps its rules there, not in a separate editor file
+
 ## Cursor Learn
 
 Cursor's course on using AI well as a programmer. It is not about training AI models, and the ideas apply to any AI tool

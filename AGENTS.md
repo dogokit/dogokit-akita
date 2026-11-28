@@ -44,7 +44,8 @@ This is a default, not a rule. If you work alone, or your tool has a better way,
 
 ## Before you finish
 
-- Run `vp run check` (format, lint, types, Markdown lint). Fix with `vp run fix`
+- Run `vp run check` (format, lint, types, Markdown lint). Fix with `vp run check:fix`
+- A Git pre-commit hook in `.vite-hooks/pre-commit` runs `vp run check` for every agent. `vp install` turns it on. Never skip it with `--no-verify`
 - Keep changes small and in the right folder
 - Do not add real app code. Code in `apps/` and `packages/` stays a minimal example, like `index.ts`. Tool config lives in `vite.config.ts`
 
