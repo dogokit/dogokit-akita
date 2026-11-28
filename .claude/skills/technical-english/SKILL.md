@@ -49,3 +49,7 @@ Return only the rewritten text. No preamble, no summary
 Before: "This tool will attempt to synchronize state across the backends that have been configured, and if a conflict is detected it may resolve it automatically."
 
 After: "The tool tries to synchronize state across the configured backends. If the tool finds a conflict, it may resolve the conflict automatically."
+
+## Need more rigor
+
+This skill is a short set of rules. For a fuller ASD-STE100 workflow, with a structural linter, longer examples and a stricter mode, use [asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) by Dustin Yuchen Teng (MIT). Do not copy its files into this repo. Link to it.
