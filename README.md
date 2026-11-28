@@ -7,7 +7,7 @@
     <span> · <span>
     <a href="#tech-stack">Tech Stack</a>
     <span> · <span>
-    <a href="docs/guides/start.md">Getting Started</a>
+    <a href="docs/guides/getting-started.md">Getting Started</a>
   </p>
 </div>
 
@@ -298,11 +298,9 @@ The main defaults.
 
 ## Guides
 
-- [Getting Started](docs/guides/start.md)
+- [Getting Started](docs/guides/getting-started.md)
 - [Workflow](docs/guides/workflow.md)
 - [Environments](docs/guides/environments.md)
-- [Scripts](docs/guides/scripts.md)
-- [Steps](docs/guides/steps.md)
 - [Tech Stack](stacks/tech-stack.md)
 - [System Design](docs/guides/system-design.md)
 - [Domain-Driven Design](docs/guides/domain-driven-design.md)
