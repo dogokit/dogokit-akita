@@ -299,6 +299,7 @@ The main defaults.
 ## Guides
 
 - [Getting Started](docs/guides/getting-started.md)
+- [Web App Features](docs/guides/web-app-features.md)
 - [Workflow](docs/guides/workflow.md)
 - [Environments](docs/guides/environments.md)
 - [Tech Stack](stacks/tech-stack.md)

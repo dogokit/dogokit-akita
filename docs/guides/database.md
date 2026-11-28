@@ -44,6 +44,14 @@ The image is Postgres 19. A data folder made by an older major version will not 
 
 Older versions of this file mounted the data folder at the wrong path (`/var/lib/postgres`), so their data was never saved to the volume. If you ran that version, dump the database before you switch, since `infra:down` will not keep that data.
 
+## Primary Keys
+
+UUID is not the only ID that stays unique across many servers. You can also use Snowflake IDs, ULIDs or NanoIDs.
+
+Random UUIDs can slow down inserts as a table grows, since each new row lands in a random place in the index. IDs that sort by time, like ULID or UUIDv7, avoid this.
+
+- [The problem with using a UUID primary key in MySQL](https://planetscale.com/blog/the-problem-with-using-a-uuid-primary-key-in-mysql)
+
 ## Database Backup and Restore
 
 🚧
