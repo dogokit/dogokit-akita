@@ -13,19 +13,19 @@ Official links:
 
 One `vite-plus` package replaces a pile of dev tools. You do not install, pin or update them one by one. Update `vite-plus` and they all move together, at versions tested to work with each other
 
-| Command                 | Tool inside | What it does                   | Replaces                   |
-| ----------------------- | ----------- | ------------------------------ | -------------------------- |
-| `vp dev`, `vp build`    | Vite        | Dev server and app build       | webpack, Create React App  |
-| Used by `vp build`      | Rolldown    | Bundler inside Vite            | Rollup, esbuild            |
-| `vp test`               | Vitest      | Test runner                    | Jest                       |
-| `vp lint`               | Oxlint      | Linter                         | ESLint                     |
-| `vp fmt`                | Oxfmt       | Formatter                      | Prettier, Biome            |
-| `vp check`              | tsrs        | TypeScript type checks         | `tsc --noEmit`             |
-| `vp pack`               | tsdown      | Library build                  | tsup, unbuild              |
-| `vpx <file>`            | oxc-node    | Run a TypeScript file directly | tsx, ts-node               |
-| `vp run`                | Vite Task   | Task runner with a cache       | Turborepo, Nx, npm-run-all |
-| `vp hooks`, `vp staged` | Git hooks   | Pre-commit and staged checks   | husky, lint-staged         |
-| `vp env`, `vp install`  | Runtime     | Node.js and package manager    | nvm, fnm, Volta, Corepack  |
+| Now (Vite+)                 | Before (alternatives)      | What it does                   |
+| --------------------------- | -------------------------- | ------------------------------ |
+| `vp dev`, `vp build` (Vite) | webpack, Create React App  | Dev server and app build       |
+| `vp build` (Rolldown)       | Rollup, esbuild            | Bundler inside Vite            |
+| `vp test` (Vitest)          | Jest                       | Test runner                    |
+| `vp lint` (Oxlint)          | ESLint                     | Linter                         |
+| `vp fmt` (Oxfmt)            | Prettier, Biome            | Formatter                      |
+| `vp check` (tsrs)           | `tsc --noEmit`             | TypeScript type checks         |
+| `vp pack` (tsdown)          | tsup, unbuild              | Library build                  |
+| `vpx <file>` (oxc-node)     | tsx, ts-node               | Run a TypeScript file directly |
+| `vp run` (Vite Task)        | Turborepo, Nx, npm-run-all | Task runner with a cache       |
+| `vp hooks`, `vp staged`     | husky, lint-staged         | Pre-commit and staged checks   |
+| `vp env`, `vp install`      | nvm, fnm, Volta, Corepack  | Node.js and package manager    |
 
 - Do not add the bundled tools as packages yourself: `vite`, `vitest`, `oxlint`, `oxfmt`, `rolldown` or `tsdown`
 - See the versions you have: `vp --version` or `vp toolchain`
