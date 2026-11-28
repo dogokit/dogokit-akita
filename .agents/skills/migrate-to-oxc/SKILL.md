@@ -13,7 +13,7 @@ Not for a repo that already runs Vite+ (`vp check`), such as this one. Check `pa
 
 Find these before changing anything:
 
-- Biome: `biome.json`, `biome.jsonc`, or `.dotfiles/biome.json`
+- Biome: `biome.json`, `biome.jsonc`
 - Prettier: `.prettierrc*`, `prettier.config.*`, a `prettier` key in `package.json`, `.prettierignore`
 - ESLint: `.eslintrc*`, `eslint.config.*`, `.eslintignore`, `.eslintcache` in `.gitignore`
 - Scripts in `package.json` that call `biome`, `prettier`, `eslint`, or any `*:md` gate
@@ -54,7 +54,7 @@ Write down the gates and the mapping before moving on.
 ## 5. Place the configs at the repo root
 
 - Put `.oxfmtrc.json` and `.oxlintrc.json` at the repo root. Oxfmt and Oxlint find them automatically, so the scripts need no `-c` flag.
-- Keep ignore patterns in the config (`"ignorePatterns": [".claude/**"]`). Config ignore patterns cannot use `..` and resolve only inside the config's own folder, so a config in `.dotfiles/` cannot reach the repo root. Do not use a second ignore file unless the repo already has one.
+- Keep ignore patterns in the config (`"ignorePatterns": [".claude/**"]`). Config ignore patterns cannot use `..` and resolve only inside the config's own folder. Do not use a second ignore file unless the repo already has one.
 - Delete the old configs (Biome, Prettier, ESLint) and their ignore files. Do not keep copies.
 
 ## 6. Rewire the scripts
