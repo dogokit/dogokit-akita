@@ -59,6 +59,7 @@ export default defineConfig({
         name: "vite-plus",
         specifier: "vite-plus/oxlint-plugin",
       },
+      "@shadcn/lint",
     ],
     rules: {
       "vite-plus/prefer-vite-plus-imports": "error",
