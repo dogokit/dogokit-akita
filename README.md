@@ -315,6 +315,7 @@ The main defaults.
 - [UI Design System](docs/guides/ui-design-system.md)
 - [UI Components](docs/guides/ui-components.md)
 - [UI Component Library](docs/guides/ui-component-library.md)
+- [UI Animations](docs/guides/ui-animations.md)
 - [AI Agent Skills](.agents/skills/README.md)
 
 ## Contribute
