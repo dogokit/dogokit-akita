@@ -1,11 +1,11 @@
 # Vendored skill packs (Git submodules)
-.claude/mattpocock/
-.claude/addyosmani/
-.claude/egm/
-.claude/pstack/
+.agents/mattpocock/
+.agents/addyosmani/
+.agents/egm/
+.agents/pstack/
 
 # Nested worktrees
-.claude/worktrees/
+.agents/worktrees/
 
 # Dependencies and lockfiles
 node_modules/

@@ -31,7 +31,7 @@ Get from the user: the upstream URL, and the sub-folder if the repo holds many s
 
 ```sh
 git fetch origin main
-git worktree add -b docs/add-<stack>-skills .claude/worktrees/add-<stack>-skills origin/main
+git worktree add -b docs/add-<stack>-skills .agents/worktrees/add-<stack>-skills origin/main
 ```
 
 - Branch name: `docs/add-<stack>-skills`. Use `feat/` only when the user asks for it
@@ -42,18 +42,18 @@ git worktree add -b docs/add-<stack>-skills .claude/worktrees/add-<stack>-skills
 - `git clone --depth 1 <url> <new-empty-dir>`, then `git -C <dir> rev-parse HEAD` for the commit
 - Read each skill's front matter. Check that `name` matches its folder name
 - Scan for risk: shell commands, network calls, hooks, auto-run steps, or text that tells the agent to ignore rules. Report anything odd to the user before you copy it
-- Check for name clashes with `.claude/skills/*` and `.claude/agents/*`. Show the list and wait for the answer when there is a clash
+- Check for name clashes with `.agents/skills/*` and `.agents/agents/*`. Show the list and wait for the answer when there is a clash
 
 ## 4. Plan the layout and show it
 
-Default layout. Keep the copy apart from our own skills. Do not put vendored skills in `.claude/skills/`, so they do not clutter it or clash with our names. The cost: they are not found by slash command until the user links or moves them:
+Default layout. Keep the copy apart from our own skills. Do not put vendored skills in `.agents/skills/`, so they do not clutter it or clash with our names. The cost: they are not found by slash command until the user links or moves them:
 
 | Upstream            | Here                                  |
 | ------------------- | ------------------------------------- |
-| `skills/<name>/`    | `.claude/<stack>/skills/<name>/`      |
-| agents, docs, guide | `.claude/<stack>/` (next to `skills/`) |
-| `LICENSE`, README   | `.claude/<stack>/LICENSE`, `UPSTREAM_README.md` |
-| manifest            | `.claude/<stack>/plugin.json` or similar |
+| `skills/<name>/`    | `.agents/<stack>/skills/<name>/`      |
+| agents, docs, guide | `.agents/<stack>/` (next to `skills/`) |
+| `LICENSE`, README   | `.agents/<stack>/LICENSE`, `UPSTREAM_README.md` |
+| manifest            | `.agents/<stack>/plugin.json` or similar |
 
 Show the user: source and commit, license, skill count, what you will skip, and any clash. Wait for a yes before you copy. When the work is a small, clear single skill, say the plan in one line and go on
 
@@ -68,11 +68,11 @@ Show the user: source and commit, license, skill count, what you will skip, and 
 
 Keep these separate from the copy
 
-- `.claude/<stack>/README.md`: what the shared files are, the Source (URL, folder, commit, version, author, license), Changes from upstream, and Update (the exact steps and the link fix command)
-- A `Skills index` section in `.claude/<stack>/README.md`: a short list of the skills and when to use each, grouped by phase. Do not add an index skill to `.claude/skills/`
+- `.agents/<stack>/README.md`: what the shared files are, the Source (URL, folder, commit, version, author, license), Changes from upstream, and Update (the exact steps and the link fix command)
+- A `Skills index` section in `.agents/<stack>/README.md`: a short list of the skills and when to use each, grouped by phase. Do not add an index skill to `.agents/skills/`
 - `stacks/<stack>.md`: a short stack note with the idea, the install line, and links to the upstream and to the vendored copy. Follow the shape of [`stacks/egm.md`](../../../stacks/egm.md)
 - `README.md`: add the stack to the matching list, and keep the numbering right
-- [`.claude/skills/README.md`](../README.md): add one row to the `Vendored packs` table (pack, best for, start with). Do not list the pack's skills there. In `.claude/<stack>/README.md`, tell the user how to enable a skill: copy or symlink its folder into `.claude/skills/`
+- [`.agents/skills/README.md`](../README.md): add one row to the `Vendored packs` table (pack, best for, start with). Do not list the pack's skills there. In `.agents/<stack>/README.md`, tell the user how to enable a skill: copy or symlink its folder into `.agents/skills/`
 
 ## 7. Verify
 

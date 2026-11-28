@@ -15,7 +15,7 @@ claude plugin marketplace add google/elephant-goldfish-model
 claude plugin install egm@egm
 ```
 
-Skills: `egm-brainstorm`, `egm-draft`, `egm-review`, `egm-resolve`, `egm-lite`, `egm-review-loop`, `egm-bootstrap`, `egm-drift-report`. Added as a Git submodule in [`.claude/egm/`](../.claude/egm), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.claude/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file.
+Skills: `egm-brainstorm`, `egm-draft`, `egm-review`, `egm-resolve`, `egm-lite`, `egm-review-loop`, `egm-bootstrap`, `egm-drift-report`. Added as a Git submodule in [`.agents/egm/`](../.agents/egm), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.agents/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file.
 
 ## Skills index
 
@@ -23,14 +23,14 @@ The Elephant (the main agent with full project context) drafts the design. Goldf
 
 Read the chosen skill's `SKILL.md` and follow it
 
-- [`egm-brainstorm`](../.claude/egm/skills/egm-brainstorm/SKILL.md): test an idea before designing. Writes `concepts_brief.md`
-- [`egm-draft`](../.claude/egm/skills/egm-draft/SKILL.md): turn a brief or notes into a design doc. Writes `design_draft.md`
-- [`egm-review`](../.claude/egm/skills/egm-review/SKILL.md): review a design doc with fresh reviewers. Gives a review report
-- [`egm-resolve`](../.claude/egm/skills/egm-resolve/SKILL.md): work through review findings. Gives agreed changes
-- [`egm-lite`](../.claude/egm/skills/egm-lite/SKILL.md): small fix, refactor or spec tweak. Gives a short checklist and review
-- [`egm-review-loop`](../.claude/egm/skills/egm-review-loop/SKILL.md): a chosen group of reviewers for one task. Gives a review report
-- [`egm-bootstrap`](../.claude/egm/skills/egm-bootstrap/SKILL.md): docs for an existing codebase. Writes docs under `docs/designs/`
-- [`egm-drift-report`](../.claude/egm/skills/egm-drift-report/SKILL.md): docs have drifted from the code. Gives a drift report
+- [`egm-brainstorm`](../.agents/egm/skills/egm-brainstorm/SKILL.md): test an idea before designing. Writes `concepts_brief.md`
+- [`egm-draft`](../.agents/egm/skills/egm-draft/SKILL.md): turn a brief or notes into a design doc. Writes `design_draft.md`
+- [`egm-review`](../.agents/egm/skills/egm-review/SKILL.md): review a design doc with fresh reviewers. Gives a review report
+- [`egm-resolve`](../.agents/egm/skills/egm-resolve/SKILL.md): work through review findings. Gives agreed changes
+- [`egm-lite`](../.agents/egm/skills/egm-lite/SKILL.md): small fix, refactor or spec tweak. Gives a short checklist and review
+- [`egm-review-loop`](../.agents/egm/skills/egm-review-loop/SKILL.md): a chosen group of reviewers for one task. Gives a review report
+- [`egm-bootstrap`](../.agents/egm/skills/egm-bootstrap/SKILL.md): docs for an existing codebase. Writes docs under `docs/designs/`
+- [`egm-drift-report`](../.agents/egm/skills/egm-drift-report/SKILL.md): docs have drifted from the code. Gives a drift report
 
 Core loop: `egm-brainstorm` → `egm-draft` → `egm-review` → `egm-resolve` → human review on a PR → build
 
@@ -48,7 +48,7 @@ Core loop: `egm-brainstorm` → `egm-draft` → `egm-review` → `egm-resolve` �
 ## Update
 
 ```sh
-git submodule update --remote .claude/egm
+git submodule update --remote .agents/egm
 ```
 
 Then commit the new pin. Dependabot also opens a PR for it

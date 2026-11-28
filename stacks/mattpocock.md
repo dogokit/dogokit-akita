@@ -15,47 +15,47 @@ Install in Claude Code:
 claude plugin install mattpocock-skills@claude-plugins-official
 ```
 
-Added as a Git submodule in [`.claude/mattpocock/`](../.claude/mattpocock), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.claude/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file
+Added as a Git submodule in [`.agents/mattpocock/`](../.agents/mattpocock), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.agents/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file
 
 ## Skills index
 
-Pick a skill here, then read its `SKILL.md`. These are not slash commands. Not sure which one fits? Read [`ask-matt`](../.claude/mattpocock/skills/engineering/ask-matt/SKILL.md), the router over all of them
+Pick a skill here, then read its `SKILL.md`. These are not slash commands. Not sure which one fits? Read [`ask-matt`](../.agents/mattpocock/skills/engineering/ask-matt/SKILL.md), the router over all of them
 
 ### Align before you build
 
-- [`grill-with-docs`](../.claude/mattpocock/skills/engineering/grill-with-docs/SKILL.md): the agent interviews you about a plan, and writes the glossary and ADRs (decision records) as it goes. The best first skill in a repo
-- [`grill-me`](../.claude/mattpocock/skills/productivity/grill-me/SKILL.md), [`grilling`](../.claude/mattpocock/skills/productivity/grilling/SKILL.md): the same interview with nothing saved, for work with no repo
-- [`domain-modeling`](../.claude/mattpocock/skills/engineering/domain-modeling/SKILL.md): sharpen project terms in `GLOSSARY.md` and record hard choices as ADRs
-- [`codebase-design`](../.claude/mattpocock/skills/engineering/codebase-design/SKILL.md): shared words for deep modules and seams
-- [`prototype`](../.claude/mattpocock/skills/engineering/prototype/SKILL.md): throwaway code to answer one design question
-- [`research`](../.claude/mattpocock/skills/engineering/research/SKILL.md): gather facts from primary sources into a Markdown file
-- [`to-questionnaire`](../.claude/mattpocock/skills/productivity/to-questionnaire/SKILL.md): turn an open decision into questions for someone else
+- [`grill-with-docs`](../.agents/mattpocock/skills/engineering/grill-with-docs/SKILL.md): the agent interviews you about a plan, and writes the glossary and ADRs (decision records) as it goes. The best first skill in a repo
+- [`grill-me`](../.agents/mattpocock/skills/productivity/grill-me/SKILL.md), [`grilling`](../.agents/mattpocock/skills/productivity/grilling/SKILL.md): the same interview with nothing saved, for work with no repo
+- [`domain-modeling`](../.agents/mattpocock/skills/engineering/domain-modeling/SKILL.md): sharpen project terms in `GLOSSARY.md` and record hard choices as ADRs
+- [`codebase-design`](../.agents/mattpocock/skills/engineering/codebase-design/SKILL.md): shared words for deep modules and seams
+- [`prototype`](../.agents/mattpocock/skills/engineering/prototype/SKILL.md): throwaway code to answer one design question
+- [`research`](../.agents/mattpocock/skills/engineering/research/SKILL.md): gather facts from primary sources into a Markdown file
+- [`to-questionnaire`](../.agents/mattpocock/skills/productivity/to-questionnaire/SKILL.md): turn an open decision into questions for someone else
 
 ### Turn it into work
 
-- [`to-spec`](../.claude/mattpocock/skills/engineering/to-spec/SKILL.md): turn the talk so far into a spec on the issue tracker
-- [`to-tickets`](../.claude/mattpocock/skills/engineering/to-tickets/SKILL.md): split a spec into small tickets with blocking links
-- [`wayfinder`](../.claude/mattpocock/skills/engineering/wayfinder/SKILL.md): map a huge, foggy effort as decision tickets, one at a time
-- [`triage`](../.claude/mattpocock/skills/engineering/triage/SKILL.md): move incoming issues and PRs to agent-ready briefs
-- [`setup-matt-pocock-skills`](../.claude/mattpocock/skills/engineering/setup-matt-pocock-skills/SKILL.md): set the issue tracker, labels and doc layout once per repo
+- [`to-spec`](../.agents/mattpocock/skills/engineering/to-spec/SKILL.md): turn the talk so far into a spec on the issue tracker
+- [`to-tickets`](../.agents/mattpocock/skills/engineering/to-tickets/SKILL.md): split a spec into small tickets with blocking links
+- [`wayfinder`](../.agents/mattpocock/skills/engineering/wayfinder/SKILL.md): map a huge, foggy effort as decision tickets, one at a time
+- [`triage`](../.agents/mattpocock/skills/engineering/triage/SKILL.md): move incoming issues and PRs to agent-ready briefs
+- [`setup-matt-pocock-skills`](../.agents/mattpocock/skills/engineering/setup-matt-pocock-skills/SKILL.md): set the issue tracker, labels and doc layout once per repo
 
 ### Build and close out
 
-- [`implement`](../.claude/mattpocock/skills/engineering/implement/SKILL.md), [`implement-spec`](../.claude/mattpocock/skills/engineering/implement-spec/SKILL.md): build one ticket, or a whole spec with parallel subagents
-- [`tdd`](../.claude/mattpocock/skills/engineering/tdd/SKILL.md): red, green, refactor, one slice at a time
-- [`diagnosing-bugs`](../.claude/mattpocock/skills/engineering/diagnosing-bugs/SKILL.md): a loop for hard bugs and slow code
-- [`code-review`](../.claude/mattpocock/skills/engineering/code-review/SKILL.md): review a diff for standards and for the spec
-- [`pr`](../.claude/mattpocock/skills/engineering/pr/SKILL.md): write a PR body
-- [`retro`](../.claude/mattpocock/skills/engineering/retro/SKILL.md): look back on a session and fix the agent setup
-- [`improve-codebase-architecture`](../.claude/mattpocock/skills/engineering/improve-codebase-architecture/SKILL.md): find deepening chances in spare time
-- [`wizard`](../.claude/mattpocock/skills/engineering/wizard/SKILL.md): a bash wizard for steps only a human can do
+- [`implement`](../.agents/mattpocock/skills/engineering/implement/SKILL.md), [`implement-spec`](../.agents/mattpocock/skills/engineering/implement-spec/SKILL.md): build one ticket, or a whole spec with parallel subagents
+- [`tdd`](../.agents/mattpocock/skills/engineering/tdd/SKILL.md): red, green, refactor, one slice at a time
+- [`diagnosing-bugs`](../.agents/mattpocock/skills/engineering/diagnosing-bugs/SKILL.md): a loop for hard bugs and slow code
+- [`code-review`](../.agents/mattpocock/skills/engineering/code-review/SKILL.md): review a diff for standards and for the spec
+- [`pr`](../.agents/mattpocock/skills/engineering/pr/SKILL.md): write a PR body
+- [`retro`](../.agents/mattpocock/skills/engineering/retro/SKILL.md): look back on a session and fix the agent setup
+- [`improve-codebase-architecture`](../.agents/mattpocock/skills/engineering/improve-codebase-architecture/SKILL.md): find deepening chances in spare time
+- [`wizard`](../.agents/mattpocock/skills/engineering/wizard/SKILL.md): a bash wizard for steps only a human can do
 
 ### Talk and hand off
 
-- [`handoff`](../.claude/mattpocock/skills/productivity/handoff/SKILL.md): compact the session into a file for the next agent
-- [`wait-what`](../.claude/mattpocock/skills/productivity/wait-what/SKILL.md): re-explain a message that did not land
-- [`teach`](../.claude/mattpocock/skills/productivity/teach/SKILL.md): teach a new concept in this workspace
-- [`writing-for-agents`](../.claude/mattpocock/skills/productivity/writing-for-agents/SKILL.md): write skills and `AGENTS.md`
+- [`handoff`](../.agents/mattpocock/skills/productivity/handoff/SKILL.md): compact the session into a file for the next agent
+- [`wait-what`](../.agents/mattpocock/skills/productivity/wait-what/SKILL.md): re-explain a message that did not land
+- [`teach`](../.agents/mattpocock/skills/productivity/teach/SKILL.md): teach a new concept in this workspace
+- [`writing-for-agents`](../.agents/mattpocock/skills/productivity/writing-for-agents/SKILL.md): write skills and `AGENTS.md`
 
 Main flow: `grill-with-docs` → `to-spec` → `to-tickets` → `implement` with `tdd` → `code-review` → `pr` → `retro`
 
@@ -76,7 +76,7 @@ Main flow: `grill-with-docs` → `to-spec` → `to-tickets` → `implement` with
 ## Update
 
 ```sh
-git submodule update --remote .claude/mattpocock
+git submodule update --remote .agents/mattpocock
 ```
 
 Then commit the new pin. Dependabot also opens a PR for it

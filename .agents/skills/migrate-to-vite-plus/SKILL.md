@@ -48,7 +48,7 @@ Every contributor and CI runs `vp`, so the repo needs it on every machine.
 
 ## 3. Work on a branch in a worktree
 
-The migration touches many files. In an agent session, make a new worktree in `.claude/worktrees/` on a new branch, and do not switch branches in the main checkout. Follow the repo's worktree rule in `AGENTS.md`.
+The migration touches many files. In an agent session, make a new worktree in `.agents/worktrees/` on a new branch, and do not switch branches in the main checkout. Follow the repo's worktree rule in `AGENTS.md`.
 
 ## 4. Migrate the tool config
 
@@ -113,14 +113,14 @@ Example:
 
 - **Hooks:** only if the repo had hooks. `vp config --hooks` installs the hook dispatcher, and `vp staged` runs linters on staged files in place of lint-staged. Rewrite hook commands in `.claude/settings.json` and git hooks to `vp run` or `vp` commands.
 - **Docs and agent files:** update `AGENTS.md`, `README.md`, `.github/` files, `docs/` and the repo's own skills. Tell readers to install `vp` first. Keep the word Bun only where it describes Bun as an option, such as in a Bun stack note.
-- **Skip** vendored packs (Git submodules under `.claude/<pack>/`) and examples from other repos, such as the `migrate-to-oxc` example. Their commands are not ours to change.
+- **Skip** vendored packs (Git submodules under `.agents/<pack>/`) and examples from other repos, such as the `migrate-to-oxc` example. Their commands are not ours to change.
 - **Editor:** in `.vscode/extensions.json`, add `VoidZero.vite-plus-extension-pack`. Remove `biomejs.biome`, `esbenp.prettier-vscode` and `dbaeumer.vscode-eslint`, and remove trailing commas, which are invalid JSON. In `.vscode/settings.json`, set `oxc.oxc-vscode` as the default formatter for each language that Biome or Prettier handled before, and remove the ESLint code actions.
 - **Stack note:** make sure `stacks/vite-plus.md` matches what the repo does.
 
 Find what is left with:
 
 ```sh
-git grep -n -E "bun (run|install|add|x)|bunx|npx|pnpx|npm (run|i|install)|pnpm|yarn|biome|prettier|eslint" -- ':!.claude/mattpocock' ':!.claude/addyosmani' ':!.claude/egm' ':!.claude/pstack' ':!.claude/skills/migrate-to-oxc' ':!bun.lock'
+git grep -n -E "bun (run|install|add|x)|bunx|npx|pnpx|npm (run|i|install)|pnpm|yarn|biome|prettier|eslint" -- ':!.agents/mattpocock' ':!.agents/addyosmani' ':!.agents/egm' ':!.agents/pstack' ':!.agents/skills/migrate-to-oxc' ':!bun.lock'
 ```
 
 Skip vendored packs and examples, as above. Add a pathspec for each pack the repo vendors. Explain each remaining hit.

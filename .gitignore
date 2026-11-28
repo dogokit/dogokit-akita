@@ -20,5 +20,7 @@ tsconfig.tsbuildinfo
 # Graphify output
 /graphify-out
 
-# Claude Code worktrees
-/.claude/worktrees
+# Agent worktrees and local settings. .claude links to .agents, so these
+# paths also cover .claude/worktrees and .claude/settings.local.json
+/.agents/worktrees
+/.agents/settings.local.json

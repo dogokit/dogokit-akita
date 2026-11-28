@@ -28,7 +28,7 @@ gh pr view <n> --json files --jq '[.files[].path]|join(", ")'
 ```
 
 - Note which PRs share files. Shared files are the only likely conflicts
-- Match each PR branch to its worktree. Worktrees often sit in `.claude/worktrees/`
+- Match each PR branch to its worktree. Worktrees often sit in `.agents/worktrees/`
 - Flag a surprising file in a PR (for example `package.json` in a docs PR) and ask once. If the user already said it is fine, do not ask again
 
 ## Step 2: Decide on orchestration

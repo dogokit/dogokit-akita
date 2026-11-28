@@ -52,4 +52,4 @@ After: "The tool tries to synchronize state across the configured backends. If t
 
 ## Need more rigor
 
-This skill is a short set of rules. For a fuller ASD-STE100 workflow, with a structural linter, longer examples and a stricter mode, use [asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) by Dustin Yuchen Teng (MIT). Link to it. Do not copy its files into this repo by hand. To use it here, vendor it as a skill pack, like the other packs in `.claude/`.
+This skill is a short set of rules. For a fuller ASD-STE100 workflow, with a structural linter, longer examples and a stricter mode, use [asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) by Dustin Yuchen Teng (MIT). Link to it. Do not copy its files into this repo by hand. To use it here, vendor it as a skill pack, like the other packs in `.agents/`.
