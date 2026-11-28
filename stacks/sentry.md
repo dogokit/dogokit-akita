@@ -3,7 +3,7 @@
 Run the Sentry Wizard for Remix:
 
 ```sh
-pnpx @sentry/wizard@latest -i remix
+vpx @sentry/wizard@latest -i remix
 ```
 
 How it looks like:
