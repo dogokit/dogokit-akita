@@ -1,6 +1,6 @@
 # AI Agent Skills
 
-AI agent skills live primarily in [`.claude/skills`](.). For others, can just use symbolic links. Each one is a `SKILL.md` that the agent loads when the task fits, or when you type `/<skill-name>`.
+AI agent skills live primarily in [`.agents/skills`](.). For others, can just use symbolic links. Each one is a `SKILL.md` that the agent loads when the task fits, or when you type `/<skill-name>`.
 
 ## Write
 
@@ -42,7 +42,7 @@ AI agent skills live primarily in [`.claude/skills`](.). For others, can just us
 
 ## Vendored packs
 
-Other people's skill packs, each a Git submodule in its own `.claude/<pack>/` folder. They are not slash commands: open the stack note for the pack, pick a skill, and read its `SKILL.md`. Use one when it fits the task, and mix them freely
+Other people's skill packs, each a Git submodule in its own `.agents/<pack>/` folder. They are not slash commands: open the stack note for the pack, pick a skill, and read its `SKILL.md`. Use one when it fits the task, and mix them freely
 
 | Pack | Best for | Start with |
 | --- | --- | --- |

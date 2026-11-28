@@ -23,7 +23,7 @@ This repo is documentation only. It is a curated reference of tools, stack choic
 ## Good to know
 
 - Agent rules live in [AGENTS.md](../AGENTS.md)
-- AI agent skills live in [.claude/skills](../.claude/skills/README.md)
+- AI agent skills live in [.agents/skills](../.agents/skills/README.md)
 
 ## License
 

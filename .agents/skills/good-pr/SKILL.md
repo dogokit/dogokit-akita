@@ -27,11 +27,11 @@ Open or update one PR from the current branch. Read [`human-friendly`](../human-
    - On the base branch: do not switch branches here. Create a new worktree and branch, then do every later step inside it
      - Branch name: `<type>/<issue-key>-short-slug` or `<type>/short-slug`
      - Use the tool's own worktree feature when it has one (for example Claude Code `EnterWorktree` or an Orca worktree)
-     - Otherwise: `git fetch origin && git worktree add -b <branch> .claude/worktrees/<slug> origin/<base>`
+     - Otherwise: `git fetch origin && git worktree add -b <branch> .agents/worktrees/<slug> origin/<base>`
      - Uncommitted changes in the main checkout: copy them over with `git diff HEAD --binary | git -C <worktree> apply` and copy untracked files by hand. Ask before you clean them out of the main checkout
      - Skip the worktree only when the repo rules allow direct pushes to the base
    - Already in a worktree on a feature branch: keep going there
-   - An existing PR branch: check it out in a new worktree with `git fetch origin <branch> && git worktree add .claude/worktrees/<slug> <branch>`, not with `git checkout` or `gh pr checkout` in the main checkout
+   - An existing PR branch: check it out in a new worktree with `git fetch origin <branch> && git worktree add .agents/worktrees/<slug> <branch>`, not with `git checkout` or `gh pr checkout` in the main checkout
    - New worktree: before you edit any file, install dependencies (for example `vp install`) in the worktree and in the main checkout. A new worktree has no `node_modules`. Hooks can run the checks in the main checkout, and its `node_modules` can be stale after a pull. Then run the project checks in both places. If a hook check fails but your own run passes, the hook runs somewhere else: find where and fix it there
    - Base is another open PR's branch (a stacked PR): say so in the report. [`good-merge`](../good-merge/SKILL.md) moves this PR to the default branch after that PR merges
 2. Commit what is left

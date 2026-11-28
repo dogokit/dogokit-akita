@@ -16,57 +16,57 @@ Install in Claude Code:
 /plugin install agent-skills@addy-agent-skills
 ```
 
-Added as a Git submodule in [`.claude/addyosmani/`](../.claude/addyosmani), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.claude/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file
+Added as a Git submodule in [`.agents/addyosmani/`](../.agents/addyosmani), pinned to an upstream commit. We do not edit it. To change a skill, copy it into `.agents/skills/` and link back to the original here. Not slash commands: read the `SKILL.md` file
 
 ## Skills index
 
-Pick a skill here, then read its `SKILL.md`. These are not slash commands. Not sure which one fits? Read [`using-agent-skills`](../.claude/addyosmani/skills/using-agent-skills/SKILL.md), the meta skill
+Pick a skill here, then read its `SKILL.md`. These are not slash commands. Not sure which one fits? Read [`using-agent-skills`](../.agents/addyosmani/skills/using-agent-skills/SKILL.md), the meta skill
 
 ### Define: what to build
 
-- [`interview-me`](../.claude/addyosmani/skills/interview-me/SKILL.md): one question at a time until the real goal is clear
-- [`idea-refine`](../.claude/addyosmani/skills/idea-refine/SKILL.md): turn a vague idea into a sharp one
-- [`spec-driven-development`](../.claude/addyosmani/skills/spec-driven-development/SKILL.md): write a spec before code. Command: [`spec`](../.claude/addyosmani/.claude/commands/spec.md)
-- [`constraint-driven-development`](../.claude/addyosmani/skills/constraint-driven-development/SKILL.md): write the quality bar to `CONSTRAINTS.md`. Command: [`constraints`](../.claude/addyosmani/.claude/commands/constraints.md)
+- [`interview-me`](../.agents/addyosmani/skills/interview-me/SKILL.md): one question at a time until the real goal is clear
+- [`idea-refine`](../.agents/addyosmani/skills/idea-refine/SKILL.md): turn a vague idea into a sharp one
+- [`spec-driven-development`](../.agents/addyosmani/skills/spec-driven-development/SKILL.md): write a spec before code. Command: [`spec`](../.agents/addyosmani/.claude/commands/spec.md)
+- [`constraint-driven-development`](../.agents/addyosmani/skills/constraint-driven-development/SKILL.md): write the quality bar to `CONSTRAINTS.md`. Command: [`constraints`](../.agents/addyosmani/.claude/commands/constraints.md)
 
 ### Plan: break it down
 
-- [`planning-and-task-breakdown`](../.claude/addyosmani/skills/planning-and-task-breakdown/SKILL.md): small tasks with acceptance criteria. Command: [`plan`](../.claude/addyosmani/.claude/commands/plan.md)
+- [`planning-and-task-breakdown`](../.agents/addyosmani/skills/planning-and-task-breakdown/SKILL.md): small tasks with acceptance criteria. Command: [`plan`](../.agents/addyosmani/.claude/commands/plan.md)
 
 ### Build: write the code
 
-- [`incremental-implementation`](../.claude/addyosmani/skills/incremental-implementation/SKILL.md): thin slices, each tested and committed. Command: [`build`](../.claude/addyosmani/.claude/commands/build.md), with `build auto` to run the whole plan after one approval
-- [`test-driven-development`](../.claude/addyosmani/skills/test-driven-development/SKILL.md): red, green, refactor. Command: [`test`](../.claude/addyosmani/.claude/commands/test.md)
-- [`doubt-driven-development`](../.claude/addyosmani/skills/doubt-driven-development/SKILL.md): a fresh-context reviewer doubts each big decision as you build
-- [`source-driven-development`](../.claude/addyosmani/skills/source-driven-development/SKILL.md): check each choice against official docs
-- [`context-engineering`](../.claude/addyosmani/skills/context-engineering/SKILL.md): give the agent the right context and rules
-- [`frontend-ui-engineering`](../.claude/addyosmani/skills/frontend-ui-engineering/SKILL.md), [`api-and-interface-design`](../.claude/addyosmani/skills/api-and-interface-design/SKILL.md): UI and API design
+- [`incremental-implementation`](../.agents/addyosmani/skills/incremental-implementation/SKILL.md): thin slices, each tested and committed. Command: [`build`](../.agents/addyosmani/.claude/commands/build.md), with `build auto` to run the whole plan after one approval
+- [`test-driven-development`](../.agents/addyosmani/skills/test-driven-development/SKILL.md): red, green, refactor. Command: [`test`](../.agents/addyosmani/.claude/commands/test.md)
+- [`doubt-driven-development`](../.agents/addyosmani/skills/doubt-driven-development/SKILL.md): a fresh-context reviewer doubts each big decision as you build
+- [`source-driven-development`](../.agents/addyosmani/skills/source-driven-development/SKILL.md): check each choice against official docs
+- [`context-engineering`](../.agents/addyosmani/skills/context-engineering/SKILL.md): give the agent the right context and rules
+- [`frontend-ui-engineering`](../.agents/addyosmani/skills/frontend-ui-engineering/SKILL.md), [`api-and-interface-design`](../.agents/addyosmani/skills/api-and-interface-design/SKILL.md): UI and API design
 
 ### Verify: prove it works
 
-- [`browser-testing-with-devtools`](../.claude/addyosmani/skills/browser-testing-with-devtools/SKILL.md): check the app in a real browser
-- [`debugging-and-error-recovery`](../.claude/addyosmani/skills/debugging-and-error-recovery/SKILL.md): reproduce, localize, reduce, fix, guard
+- [`browser-testing-with-devtools`](../.agents/addyosmani/skills/browser-testing-with-devtools/SKILL.md): check the app in a real browser
+- [`debugging-and-error-recovery`](../.agents/addyosmani/skills/debugging-and-error-recovery/SKILL.md): reproduce, localize, reduce, fix, guard
 
 ### Review: gates before merge
 
-- [`code-review-and-quality`](../.claude/addyosmani/skills/code-review-and-quality/SKILL.md): five-axis review. Command: [`review`](../.claude/addyosmani/.claude/commands/review.md)
-- [`code-simplification`](../.claude/addyosmani/skills/code-simplification/SKILL.md): simpler code, same behavior. Command: [`code-simplify`](../.claude/addyosmani/.claude/commands/code-simplify.md)
-- [`security-and-hardening`](../.claude/addyosmani/skills/security-and-hardening/SKILL.md): OWASP checks, auth, secrets
-- [`performance-optimization`](../.claude/addyosmani/skills/performance-optimization/SKILL.md): measure first, then fix. Command: [`webperf`](../.claude/addyosmani/.claude/commands/webperf.md)
-- [`accessibility-engineering`](../.claude/addyosmani/skills/accessibility-engineering/SKILL.md): WCAG 2.2 AA audit and fixes. Command: [`a11y`](../.claude/addyosmani/.claude/commands/a11y.md)
+- [`code-review-and-quality`](../.agents/addyosmani/skills/code-review-and-quality/SKILL.md): five-axis review. Command: [`review`](../.agents/addyosmani/.claude/commands/review.md)
+- [`code-simplification`](../.agents/addyosmani/skills/code-simplification/SKILL.md): simpler code, same behavior. Command: [`code-simplify`](../.agents/addyosmani/.claude/commands/code-simplify.md)
+- [`security-and-hardening`](../.agents/addyosmani/skills/security-and-hardening/SKILL.md): OWASP checks, auth, secrets
+- [`performance-optimization`](../.agents/addyosmani/skills/performance-optimization/SKILL.md): measure first, then fix. Command: [`webperf`](../.agents/addyosmani/.claude/commands/webperf.md)
+- [`accessibility-engineering`](../.agents/addyosmani/skills/accessibility-engineering/SKILL.md): WCAG 2.2 AA audit and fixes. Command: [`a11y`](../.agents/addyosmani/.claude/commands/a11y.md)
 
 ### Ship: deploy with confidence
 
-- [`shipping-and-launch`](../.claude/addyosmani/skills/shipping-and-launch/SKILL.md): pre-launch checklist and go or no-go. Command: [`ship`](../.claude/addyosmani/.claude/commands/ship.md)
-- [`git-workflow-and-versioning`](../.claude/addyosmani/skills/git-workflow-and-versioning/SKILL.md), [`ci-cd-and-automation`](../.claude/addyosmani/skills/ci-cd-and-automation/SKILL.md): commits, branches and pipelines
-- [`deprecation-and-migration`](../.claude/addyosmani/skills/deprecation-and-migration/SKILL.md), [`documentation-and-adrs`](../.claude/addyosmani/skills/documentation-and-adrs/SKILL.md), [`observability-and-instrumentation`](../.claude/addyosmani/skills/observability-and-instrumentation/SKILL.md): retire old code, record decisions, see production
+- [`shipping-and-launch`](../.agents/addyosmani/skills/shipping-and-launch/SKILL.md): pre-launch checklist and go or no-go. Command: [`ship`](../.agents/addyosmani/.claude/commands/ship.md)
+- [`git-workflow-and-versioning`](../.agents/addyosmani/skills/git-workflow-and-versioning/SKILL.md), [`ci-cd-and-automation`](../.agents/addyosmani/skills/ci-cd-and-automation/SKILL.md): commits, branches and pipelines
+- [`deprecation-and-migration`](../.agents/addyosmani/skills/deprecation-and-migration/SKILL.md), [`documentation-and-adrs`](../.agents/addyosmani/skills/documentation-and-adrs/SKILL.md), [`observability-and-instrumentation`](../.agents/addyosmani/skills/observability-and-instrumentation/SKILL.md): retire old code, record decisions, see production
 
 ## Notes
 
 - Skill and command text says `agent-skills:<name>`. Read the `SKILL.md` for it
-- `agents/` are not registered as subagents here. To use one, copy it to `.claude/agents/`, or install the upstream plugin
+- `agents/` are not registered as subagents here. To use one, copy it to `.agents/agents/`, or install the upstream plugin
 - Three skills ship helper scripts: `accessibility-engineering`, `constraint-driven-development` and `idea-refine`. Read a script before you run it
-- Roll out slowly. Upstream's [adoption guide](../.claude/addyosmani/docs/adoption-guide.md) says to start with verification skills, not all 26 at once
+- Roll out slowly. Upstream's [adoption guide](../.agents/addyosmani/docs/adoption-guide.md) says to start with verification skills, not all 26 at once
 
 ## Source
 
@@ -77,7 +77,7 @@ Pick a skill here, then read its `SKILL.md`. These are not slash commands. Not s
 ## Update
 
 ```sh
-git submodule update --remote .claude/addyosmani
+git submodule update --remote .agents/addyosmani
 ```
 
 Then commit the new pin. Dependabot also opens a PR for it

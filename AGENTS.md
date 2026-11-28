@@ -10,13 +10,13 @@ This repo is mostly docs, with a few minimal code examples. Read the [README](RE
 - `docs/guides/`: how-to guides
 - `docs/references/`: credits and inspirations
 - `graphify-out/`: local knowledge graph, git-ignored. Build it once per worktree, see [Graphify](stacks/graphify.md)
-- `.claude/skills/`: agent skills, listed in its [README](.claude/skills/README.md)
-- `.agents/`: symlink to `.claude/` for agent tools that read `.agents/`. Edit files in `.claude/` only
-- `.claude/<pack>/`: skill packs from other people (`mattpocock`, `addyosmani`, `egm`, `pstack`). All four are Git submodules, so run `git clone --recurse-submodules`. Notes for each pack live in `stacks/`
+- `.agents/skills/`: agent skills, listed in its [README](.agents/skills/README.md)
+- `.claude/`: symlink to `.agents/` for Claude Code, which reads `.claude/`. Edit files in `.agents/` only
+- `.agents/<pack>/`: skill packs from other people (`mattpocock`, `addyosmani`, `egm`, `pstack`). All four are Git submodules, so run `git clone --recurse-submodules`. Notes for each pack live in `stacks/`
 
 ## Pick a workflow
 
-No single workflow rules this repo. Our own skills in `.claude/skills/` come first. The vendored packs are a toolbox: take one skill from a pack when it fits, and mix packs freely
+No single workflow rules this repo. Our own skills in `.agents/skills/` come first. The vendored packs are a toolbox: take one skill from a pack when it fits, and mix packs freely
 
 Match the effort to the stakes. Find the row that fits the size, goal, and risk. If they point to different rows, pick the riskier one
 
@@ -28,7 +28,7 @@ Match the effort to the stakes. Find the row that fits the size, goal, and risk.
 | Big or fuzzy feature                 | Many files or several PRs | Fuzzy                    | Medium              | `plan-the-lion`, `tdd-the-barramundi`, `implement-the-ant` | Pocock `grill-with-docs`, `to-spec`, `to-tickets`, Osmani `planning-and-task-breakdown`, `incremental-implementation`, EGM `egm-brainstorm`, pstack `figure-it-out` | A check after each phase                   |
 | Production, security, or cannot undo | Any                       | Clear                    | High, hard to undo  | `review-the-kangaroo`, `db-the-bee`                        | Osmani `security-and-hardening`, `shipping-and-launch`, `doubt-driven-development`, pstack `blast-radius`, `principle-prove-it-works`                               | A full review and a fresh-eyes doubt check |
 
-Each pack's skill paths are in its stack note in `stacks/` and in the [skills README](.claude/skills/README.md)
+Each pack's skill paths are in its stack note in `stacks/` and in the [skills README](.agents/skills/README.md)
 
 Rules:
 
@@ -38,7 +38,7 @@ Rules:
 
 ## Worktrees by default
 
-This repo is built for AI agents first. Each branch gets its own Git worktree in `.claude/worktrees/`, so several agents can work side by side without touching the main checkout. Many of our skills, like `good-pr` and `add`, create a worktree for you
+This repo is built for AI agents first. Each branch gets its own Git worktree in `.agents/worktrees/`, so several agents can work side by side without touching the main checkout. Many of our skills, like `good-pr` and `add`, create a worktree for you
 
 This is a default, not a rule. If you work alone, or your tool has a better way, a plain branch in one checkout is fine
 
@@ -53,4 +53,4 @@ This is a default, not a rule. If you work alone, or your tool has a better way,
 - Write short, plain sentences. Use the `human-friendly` skill for user-facing text
 - Commits follow Conventional Commits (`good-commit` skill)
 - For branches and PRs, follow [CONTRIBUTING](.github/CONTRIBUTING.md) and the `good-pr` skill
-- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.claude/worktrees/` and move the session into it. See [Worktrees by default](#worktrees-by-default) and step 1 of the [`good-pr` skill](.claude/skills/good-pr/SKILL.md)
+- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.agents/worktrees/` and move the session into it. See [Worktrees by default](#worktrees-by-default) and step 1 of the [`good-pr` skill](.agents/skills/good-pr/SKILL.md)

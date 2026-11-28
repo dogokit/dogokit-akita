@@ -35,7 +35,7 @@ Add an entry to this repo. Most entries are a new stack note. Read [`human-frien
 
 ```sh
 git fetch origin main
-git worktree add -b docs/add-<slug> .claude/worktrees/add-<slug> origin/main
+git worktree add -b docs/add-<slug> .agents/worktrees/add-<slug> origin/main
 ```
 
 - Branch name: `docs/add-<slug>`. For several entries use a short group name, like `docs/add-oxc-tools`

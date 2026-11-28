@@ -12,7 +12,7 @@ Write a private skill into the main checkout. Read [`human-friendly`](../human-f
 - `__*` must be ignored by git, or the skill can be committed. Git reads that rule from the project `.gitignore`, the `info/exclude` file, or the user's global gitignore file. The skill needs no branch, worktree or PR when the rule is there
 - Ignored files do not copy between worktrees. A skill made in a linked worktree is lost to every other worktree
 - The user does not want private skills in global `~/.claude/skills`. They want them inside the repo
-- So the one place is the main checkout, `.claude/skills/<__name>/SKILL.md`
+- So the one place is the main checkout, `.agents/skills/<__name>/SKILL.md`
 
 ## Rules
 
@@ -20,7 +20,7 @@ Write a private skill into the main checkout. Read [`human-friendly`](../human-f
 2. Write only into the main checkout. Never into a linked worktree, never into `~/.claude/skills`, even when the session runs in a worktree
 3. Do not create a branch, worktree, commit or PR for it
 4. Do not write the skill until git ignores its path. If no `__*` rule applies, stop and suggest the fix (see below). Never write a skill that git would commit
-5. Do not edit `.gitignore`, the global gitignore file, `.claude/skills/README.md` or any tracked file without the user's yes. A private skill is not listed anywhere tracked
+5. Do not edit `.gitignore`, the global gitignore file, `.agents/skills/README.md` or any tracked file without the user's yes. A private skill is not listed anywhere tracked
 6. Do not overwrite an existing skill. Look first, and ask if the name is taken
 7. If the user asks to move a private skill, move the file (`mv`) and remove the old empty folder. Never leave a copy behind
 
@@ -33,16 +33,16 @@ Write a private skill into the main checkout. Read [`human-friendly`](../human-f
    ```
 
    Its path is `<main>`. Do not guess the path
-2. Check the name is free: `ls <main>/.claude/skills/<__name>`. Stop and ask if it exists
+2. Check the name is free: `ls <main>/.agents/skills/<__name>`. Stop and ask if it exists
 3. Check git ignores the path before writing anything. The path does not need to exist yet:
 
    ```text
-   git -C <main> check-ignore -v .claude/skills/<__name>/SKILL.md
+   git -C <main> check-ignore -v .agents/skills/<__name>/SKILL.md
    ```
 
    - Output with a `__*` pattern: git ignores it. Note the source. It is the project `.gitignore` (tracked, shared with the team) or the global gitignore file (personal, every repo). Go on to step 4
    - No output: git does not ignore it. Go to [No ignore rule](#no-ignore-rule) and stop until the user answers
-4. Write `<main>/.claude/skills/<__name>/SKILL.md` with the Write tool. Use this frontmatter:
+4. Write `<main>/.agents/skills/<__name>/SKILL.md` with the Write tool. Use this frontmatter:
 
    ```text
    ---
@@ -51,11 +51,11 @@ Write a private skill into the main checkout. Read [`human-friendly`](../human-f
    ---
    ```
 
-   Then a short body: rules, then numbered steps. Link to the repo skills it builds on, such as `good-merge` or `human-friendly`. Match the style of the other skills in `.claude/skills/`
+   Then a short body: rules, then numbered steps. Link to the repo skills it builds on, such as `good-merge` or `human-friendly`. Match the style of the other skills in `.agents/skills/`
 5. Check again that it is ignored and nothing is dirty:
 
    ```text
-   git -C <main> check-ignore -v .claude/skills/<__name>/SKILL.md
+   git -C <main> check-ignore -v .agents/skills/<__name>/SKILL.md
    git -C <main> status --short
    ```
 
