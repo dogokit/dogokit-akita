@@ -1,6 +1,6 @@
 ---
 name: add
-description: Add one or more entries to this repo, usually a new tech stack note in stacks/, sometimes a guide in docs/guides/ or a reference in docs/references/. Runs in a new worktree and ends in a PR. A gate decides whether the entry also goes into the main README. Use when the user types /add, or asks to add, document or list a tool, stack, guide or reference. Not for vendoring another repo's skill pack (use extract-the-meerkat).
+description: Add one or more entries to this repo, usually a new tech stack note in stacks/, sometimes a guide in docs/guides/ or a reference in docs/references/. Runs in a new worktree and ends in a PR. A gate decides whether the entry also goes into the main README. Use when the user types /add, or asks to add, document or list a tool, stack, guide or reference, including add-this-into-a-guide requests with pasted text or screenshots. Not for vendoring another repo's skill pack (use extract-the-meerkat).
 ---
 
 # Add
@@ -9,10 +9,12 @@ Add an entry to this repo. Most entries are a new stack note. Read [`human-frien
 
 ## Rules
 
+- The word "add" is the trigger. Start this skill before you write any file, even when the user does not type /add and gives no branch or PR request. The worktree, the branch and the PR are the default for every add
+- Never write the entry in the main checkout first and move it later. Open the worktree (step 2) before the first edit. If you already edited on `main`, copy the changes into the new worktree and restore `main` to clean
 - Work in a new worktree and branch from `main`. Never add on `main` or on another open branch
 - One PR per request. Several entries in one request go in one PR, one commit per entry
 - Never overwrite an existing entry. If the file exists, update it only when the user asks, else stop and say so
-- Do not invent facts. Check the official site or repo for the name, links, package name and version. Use WebSearch, or the `web-fetch` agent when no fetch tool is at hand. Say so when you cannot verify one
+- Do not invent facts. When the user supplies the content (pasted text, screenshots, a link), that is the source: keep its wording close, credit the author and source in one line, and skip the web check. Otherwise check the official site or repo for the name, links, package name and version. Use WebSearch, or the `web-fetch` agent when no fetch tool is at hand. Say so when you cannot verify one
 - Keep each note short and plain. Match the shape of the notes next to it
 - Never touch app code. The only code in this repo is `index.ts`
 - Do not add a note to the README unless the user asked for it or the gate below passes
@@ -28,6 +30,7 @@ Add an entry to this repo. Most entries are a new stack note. Read [`human-frien
 | Reference | `docs/references/` | `<topic-slug>.md`   | Credits and inspirations                        |
 
 - File names are lowercase kebab-case, like `react-helmet.md`
+- The user names the target (`guides/ui-animations`): use that kind and slug. Do not ask
 - Unsure of the kind: ask once, with the options above
 - Look for a near duplicate first: `ls stacks | grep -i <word>` and `grep -ril <word> README.md stacks docs`. A tool that fits an existing note (a new package of the same tool) goes into that note
 
