@@ -9,6 +9,30 @@ Official links:
 - [Vite+ GitHub](https://github.com/voidzero-dev/vite-plus): source code, MIT license
 - Package: `vite-plus`
 
+## What is inside
+
+One `vite-plus` package replaces a pile of dev tools. You do not install, pin or update them one by one. Update `vite-plus` and they all move together, at versions tested to work with each other
+
+| Command                 | Tool inside | What it does                   | Replaces                   |
+| ----------------------- | ----------- | ------------------------------ | -------------------------- |
+| `vp dev`, `vp build`    | Vite        | Dev server and app build       | webpack, Create React App  |
+| Used by `vp build`      | Rolldown    | Bundler inside Vite            | Rollup, esbuild            |
+| `vp test`               | Vitest      | Test runner                    | Jest                       |
+| `vp lint`               | Oxlint      | Linter                         | ESLint                     |
+| `vp fmt`                | Oxfmt       | Formatter                      | Prettier, Biome            |
+| `vp check`              | tsrs        | TypeScript type checks         | `tsc --noEmit`             |
+| `vp pack`               | tsdown      | Library build                  | tsup, unbuild              |
+| `vpx <file>`            | oxc-node    | Run a TypeScript file directly | tsx, ts-node               |
+| `vp run`                | Vite Task   | Task runner with a cache       | Turborepo, Nx, npm-run-all |
+| `vp hooks`, `vp staged` | Git hooks   | Pre-commit and staged checks   | husky, lint-staged         |
+| `vp env`, `vp install`  | Runtime     | Node.js and package manager    | nvm, fnm, Volta, Corepack  |
+
+- Do not add the bundled tools as packages yourself: `vite`, `vitest`, `oxlint`, `oxfmt`, `rolldown` or `tsdown`
+- See the versions you have: `vp --version` or `vp toolchain`
+- Import from `vite-plus`, not the tool: `vite-plus` for config, `vite-plus/test` for tests. The `vite-plus/prefer-vite-plus-imports` lint rule enforces this
+- One config file, `vite.config.ts`, holds every tool's settings. No `vitest.config.ts`, `.oxlintrc.json` or `.oxfmtrc.json`
+- The root `package.json` still lists `vite`, as an alias for `@voidzero-dev/vite-plus-core`, plus a matching `overrides` entry. This makes Vite plugins load the same Vite that Vite+ uses. Keep both in sync when you update `vite-plus`
+
 ## In this repo
 
 All tool config lives in one file, `vite.config.ts`. It holds the `fmt` block (Oxfmt) and the `lint` block (Oxlint). There is no `.oxfmtrc.json` or `.oxlintrc.json`
