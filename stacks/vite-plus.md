@@ -41,7 +41,8 @@ All tool config lives in one file, `vite.config.ts`. It holds the `fmt` block (O
 - `vp check --fix`: format and apply safe lint fixes
 - `vp fmt` and `vp lint`: run one tool alone
 - `vp run <script>`: run a `package.json` script. `vpr <script>` is the short form
-- `vp install`, `vp add` and `vp dlx`: install, add and run packages
+- `vp install` and `vp add`: install and add packages
+- `vpx <pkg>`: run a package binary without installing it, like `npx`. `vpx <file.ts>` runs a TypeScript file
 
 Use `vp` in docs, hooks and scripts, not `bun run` or `npm run`. Then the same command works for every package manager
 

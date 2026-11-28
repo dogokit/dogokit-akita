@@ -55,7 +55,7 @@ Common commands:
 - `vp install`: install the packages
 - `vp add <package>`: add a package. Use `vp add -D <package>` for a dev dependency
 - `vp run <script>`: run a `package.json` script, such as `vp run check`. `vpr <script>` is the short form
-- `vp dlx <package>`: run a package without installing it
+- `vpx <package>`: run a package without installing it
 
 ### Docker
 
@@ -69,7 +69,7 @@ Install Docker with either methods:
 ## Clone repo
 
 ```sh
-vp dlx degit dogokit/dogokit-akita
+vpx degit dogokit/dogokit-akita
 ```
 
 or

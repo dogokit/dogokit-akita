@@ -49,17 +49,17 @@ Full rule summary and citations: [`references/writing-rules.md`](references/writ
 
 ## Installation
 
-### Quick Install (npx skills)
+### Quick Install (vpx skills)
 
 The fastest way to install this skill is the [skills CLI](https://skills.sh/) — no clone, no path setup. Run it from your project root:
 
 ```bash
-npx skills add danyuchn/asd-ste100-skill
+vpx skills add danyuchn/asd-ste100-skill
 ```
 
 This pulls the skill from the GitHub repo and installs it for the current project. The CLI sends anonymous install telemetry (skill name and timestamp, no personal or device information) to help rank skills on the skills.sh leaderboard. Set `DISABLE_TELEMETRY=1` to opt out.
 
-Update later with `npx skills update`.
+Update later with `vpx skills update`.
 
 ### Clone
 
