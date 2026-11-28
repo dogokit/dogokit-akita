@@ -23,6 +23,7 @@ Required UI components for various applications.
 - List
 - Slider
 - Pagination
+- Breadcrumb
 - Tiptap
 - Sortable
 - Chart
@@ -34,3 +35,7 @@ Required UI components for various applications.
 - Form
 - Dashboard
 - Chart
+
+## Links
+
+- [Breadcrumbs in Remix](https://kulpinski.dev/posts/remix-breadcrumbs)
