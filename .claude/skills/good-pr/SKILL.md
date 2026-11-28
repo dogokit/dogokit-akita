@@ -32,6 +32,7 @@ Open or update one PR from the current branch. Read [`human-friendly`](../human-
      - Skip the worktree only when the repo rules allow direct pushes to the base
    - Already in a worktree on a feature branch: keep going there
    - An existing PR branch: check it out in a new worktree with `git fetch origin <branch> && git worktree add .claude/worktrees/<slug> <branch>`, not with `git checkout` or `gh pr checkout` in the main checkout
+   - New worktree: before you edit any file, install dependencies (for example `vp install`) in the worktree and in the main checkout. A new worktree has no `node_modules`. Hooks can run the checks in the main checkout, and its `node_modules` can be stale after a pull. Then run the project checks in both places. If a hook check fails but your own run passes, the hook runs somewhere else: find where and fix it there
    - Base is another open PR's branch (a stacked PR): say so in the report. [`good-merge`](../good-merge/SKILL.md) moves this PR to the default branch after that PR merges
 2. Commit what is left
    - `git status --short`. Commit the changes that belong to this PR with [`good-commit`](../good-commit/SKILL.md)

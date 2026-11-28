@@ -38,7 +38,7 @@ Stop and report when:
 - The branch has a closed PR
 - Uncommitted changes are there and you cannot tell whether they belong to this change
 
-If the current branch is the base, do not switch branches in the main checkout. Create a worktree and branch as good-pr step 1 says, then run every later step there.
+If the current branch is the base, do not switch branches in the main checkout. Create a worktree and branch as good-pr step 1 says, install dependencies there and in the main checkout before any edit, then run every later step there.
 
 ## 2. Pick the route
 
