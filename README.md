@@ -167,6 +167,7 @@ The main defaults.
 
 ### AI Workflows
 
+- AI Workflow: Git worktree, see [Agent Guide](AGENTS.md#worktrees-by-default)
 - AI Model: [Claude by Anthropic](stacks/claude.md) / [GPT by OpenAI](stacks/gpt.md) / [Gemini by Google](stacks/gemini.md)
 - AI Agent Framework: [Mastra](stacks/mastra.md) / [Agent Native](stacks/agent-native.md)
 - AI Software Factory: [Mastra Factory](stacks/mastra.md)

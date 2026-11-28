@@ -13,7 +13,7 @@ This repo is documentation only. It is a curated reference of tools, stack choic
 ## Make a change
 
 1. Fork the repo and clone it
-2. Create a branch from `main`: `git checkout -b your-branch-name`
+2. Create a branch from `main`: `git checkout -b your-branch-name`. AI agents use a worktree instead, see [Worktrees by default](../AGENTS.md#worktrees-by-default)
 3. Install dependencies: `vp install`
 4. Make your change
 5. Run the checks: `vp run check`

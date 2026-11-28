@@ -36,6 +36,12 @@ Rules:
 - Do not copy a pack's rules into this file. Link to the pack instead
 - When an agent repeats a mistake, fix our own skill or this file, not the vendored copy
 
+## Worktrees by default
+
+This repo is built for AI agents first. Each branch gets its own Git worktree in `.claude/worktrees/`, so several agents can work side by side without touching the main checkout. Many of our skills, like `good-pr` and `add`, create a worktree for you
+
+This is a default, not a rule. If you work alone, or your tool has a better way, a plain branch in one checkout is fine
+
 ## Before you finish
 
 - Run `vp run check` (format, lint, types, Markdown lint). Fix with `vp run fix`
@@ -47,4 +53,4 @@ Rules:
 - Write short, plain sentences. Use the `human-friendly` skill for user-facing text
 - Commits follow Conventional Commits (`good-commit` skill)
 - For branches and PRs, follow [CONTRIBUTING](.github/CONTRIBUTING.md) and the `good-pr` skill
-- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.claude/worktrees/` and move the session into it. See step 1 of the [`good-pr` skill](.claude/skills/good-pr/SKILL.md)
+- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.claude/worktrees/` and move the session into it. See [Worktrees by default](#worktrees-by-default) and step 1 of the [`good-pr` skill](.claude/skills/good-pr/SKILL.md)
