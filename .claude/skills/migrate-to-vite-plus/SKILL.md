@@ -17,7 +17,7 @@ Find these before changing anything:
 - Old formatter and linter: `biome.json` or `biome.jsonc`, `.prettierrc*`, `prettier.config.*`, `.prettierignore`, `.eslintrc*`, `eslint.config.*`, `.eslintignore`, `.oxfmtrc*`, `.oxlintrc*`
 - Staged-file hooks: `lint-staged` config, `.husky/`, `simple-git-hooks`
 - Runtime and package manager: `packageManager` in `package.json`, the lockfile (`bun.lock`, `bun.lockb`, `package-lock.json`, `pnpm-lock.yaml` or `yarn.lock`), and `.nvmrc`, `.node-version`, `.tool-versions` or `engines`
-- Scripts in `package.json` that call a tool directly: `bun`, `bunx`, `npm`, `npx`, `pnpm`, `yarn`, `node`, `tsx`, `biome`, `prettier`, `eslint`, `oxlint`, `oxfmt`, `vite`, `vitest`
+- Scripts in `package.json` that call a tool directly: `bun`, `bunx`, `npm`, `npx`, `pnpm`, `pnpx`, `yarn`, `node`, `tsx`, `biome`, `prettier`, `eslint`, `oxlint`, `oxfmt`, `vite`, `vitest`
 - CI: `.github/workflows/*.yml`, such as `oven-sh/setup-bun` or `actions/setup-node`, and the command each workflow runs
 - Docs and agent files: `AGENTS.md`, `CLAUDE.md`, `README.md`, `docs/`, `.github/`, and hook commands in `.claude/settings.json`
 - Editor: `.vscode/settings.json` and `.vscode/extensions.json`
@@ -71,8 +71,7 @@ Replace the commands in `package.json` scripts, CI, hooks and docs:
 | `bun install`, `npm install`, `pnpm install`, `yarn` | `vp install` | In CI, use `vp install --frozen-lockfile` |
 | `bun add X`, `npm i X`, `pnpm add X` | `vp add X` | Use `vp add -D X` for dev dependencies |
 | `bun remove X`, `npm uninstall X` | `vp remove X` | |
-| `bunx X` or `npx X`, for a package not in dependencies | `vp dlx X` | Runs without installing it |
-| `bunx X` or `npx X`, for a package in dependencies | `vp exec X` | Runs from `node_modules/.bin` |
+| `bunx X`, `npx X` or `pnpx X` | `vpx X` | Runs a local binary if one is installed, otherwise downloads the package |
 | `bun file.ts`, `node file.js` | `vp node file.js`, or `vpx file.ts` for TypeScript | |
 | `biome check`, `prettier --check`, `eslint .` | `vp check`, `vp fmt`, `vp lint` | |
 | `oxlint`, `oxfmt` | `vp lint`, `vp fmt` | |
@@ -121,7 +120,7 @@ Example:
 Find what is left with:
 
 ```sh
-git grep -n -E "bun (run|install|add|x)|bunx|npx|npm (run|i|install)|pnpm|yarn|biome|prettier|eslint" -- ':!.claude/mattpocock' ':!.claude/addyosmani' ':!.claude/egm' ':!.claude/pstack' ':!.claude/skills/migrate-to-oxc' ':!bun.lock'
+git grep -n -E "bun (run|install|add|x)|bunx|npx|pnpx|npm (run|i|install)|pnpm|yarn|biome|prettier|eslint" -- ':!.claude/mattpocock' ':!.claude/addyosmani' ':!.claude/egm' ':!.claude/pstack' ':!.claude/skills/migrate-to-oxc' ':!bun.lock'
 ```
 
 Skip vendored packs and examples, as above. Add a pathspec for each pack the repo vendors. Explain each remaining hit.
