@@ -5,5 +5,5 @@ Quick notes on upgrading some parts.
 ## Upgrade Dependencies with Taze
 
 ```sh
-vp run upgrade
+vp run deps:upgrade
 ```

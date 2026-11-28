@@ -96,7 +96,7 @@ vp run check
 ```
 
 ```sh
-vp run fix
+vp run check:fix
 # prettier eslint stylelint
 ```
 

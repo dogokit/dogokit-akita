@@ -7,6 +7,8 @@ This guide explains each script in `package.json`. Run one with `vp run <name>`,
 The script names use a prefix to group them:
 
 - No prefix: code quality, such as `check`, `format` and `lint`
+- `check:`: a check or a fix for one kind of problem, such as `check:fix` and `check:links`
+- `deps:`: dependency scripts, such as `deps:outdated` and `deps:upgrade`
 - `infra:`: Docker Compose for the database. `infra:test:` is for the ephemeral test stack. `infra:server:` checks the server Compose file
 - `gen:`: generates values, such as a secret
 
@@ -17,13 +19,26 @@ Vite+ runs format, lint and type checks with one command, `vp check`. Its config
 | Script        | What it does                                              | When to use it                      |
 | ------------- | --------------------------------------------------------- | ----------------------------------- |
 | `check`       | Runs `vp check` (format, lint, types), then `lint:md`     | Before you finish, and in CI        |
-| `fix`         | Formats the files and applies safe lint fixes             | To fix what `check` found           |
+| `check:fix`   | Formats the files and applies safe lint fixes             | To fix what `check` found           |
 | `format`      | Formats the files with Oxfmt through Vite+ and saves them | To fix formatting only              |
 | `lint`        | Lints with Oxlint through Vite+. Warnings fail too        | To see lint problems only           |
 | `lint:md`     | Lints every Markdown file with markdownlint               | Inside `check`                      |
 | `check:links` | Checks links in the Markdown files in the root folder     | By hand, since it needs the network |
 
 `check` stops at the first failing step. To see every problem from one tool, run that tool alone, such as `vp run lint`
+
+## Full check and setup
+
+`ready` and `prepare` look alike, but they do different jobs:
+
+| Script    | What it does                                             | When it runs                          |
+| --------- | -------------------------------------------------------- | ------------------------------------- |
+| `prepare` | Turns on the Git pre-commit hook with `vp hooks enable`  | By itself, after you install packages |
+| `ready`   | Runs `check`, then `test` and `build` in every workspace | By hand, before you open a PR         |
+
+`prepare` is a setup step. Your package manager runs it on its own after an install, so you do not need to run it. The hook it turns on runs `vp run check` before each commit.
+
+`ready` is the full check. Use it when you want to know that the whole repo is ready, not only the lint and format.
 
 ## Local database
 
@@ -64,6 +79,14 @@ This script checks the file only. It does not start anything. Use real values on
 | Script       | What it does                                                 |
 | ------------ | ------------------------------------------------------------ |
 | `gen:secret` | Prints a random 32-byte string, such as for `SESSION_SECRET` |
+
+## Dependencies
+
+| Script          | What it does                                                     |
+| --------------- | ---------------------------------------------------------------- |
+| `deps:outdated` | Lists the dependencies that have a newer version                 |
+| `deps:upgrade`  | Upgrades dependencies to new versions, including major ones      |
+| `deps:ui`       | Runs the shadcn CLI, such as `vp run deps:ui add component-name` |
 
 ## Placeholder tests
 

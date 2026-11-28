@@ -79,7 +79,7 @@ vp install
 Can also check the version updates with `taze`:
 
 ```sh
-vp run outdated
+vp run deps:outdated
 ```
 
 ## Prettier
@@ -168,7 +168,7 @@ Automatically setup Tailwind CSS, PostCSS, Radix UI, Class Variance Authority, c
 and more.
 
 ```sh
-vp run ui init
+vp run deps:ui init
 ```
 
 But if install the packages manually:
@@ -186,7 +186,7 @@ components.json
 Then can install the UI component as needed:
 
 ```sh
-vp run ui add component-name
+vp run deps:ui add component-name
 ```
 
 ## Progress Bar
