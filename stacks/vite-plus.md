@@ -33,7 +33,7 @@ The repo is a Vite+ monorepo. The root `package.json` lists the workspaces in `a
 Commands:
 
 - `vp run dev`: start the web dev server
-- `vp run -r test`: run `test` in every workspace
+- `vp run -r test`: run `test` in every workspace. Cached, so unchanged packages are skipped. See [Vitest](vitest.md)
 - `vp run -r build`: run `build` in every workspace, in dependency order
 - `vp run @dogokit/web#build`: run one task in one workspace
 - `vp run ready`: check, test and build everything
