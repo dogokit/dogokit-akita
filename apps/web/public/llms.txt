@@ -1,0 +1,9 @@
+# Dogokit Akita
+
+> A minimal example web page from the Dogokit Akita repo. It shows a web app that uses a workspace package. It is not a real app
+
+## Docs
+
+- [Repo overview](https://github.com/dogokit/dogokit-akita/blob/main/README.md): stack choices and layout
+- [Web app notes](https://github.com/dogokit/dogokit-akita/blob/main/apps/web/README.md): default and extended stack for web
+- [Agent guide](https://github.com/dogokit/dogokit-akita/blob/main/AGENTS.md): how agents work in this repo

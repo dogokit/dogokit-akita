@@ -25,3 +25,4 @@ A minimal web page lives here. It imports `greet` from [`packages/utils`](../../
 
 - Dev server: `vp run @dogokit/web#dev`
 - Build: `vp run @dogokit/web#build`
+- `llms.txt`: [`public/llms.txt`](public/llms.txt) is served at `/llms.txt` and tells LLMs what the site is
