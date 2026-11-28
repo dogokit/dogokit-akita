@@ -12,6 +12,7 @@ This repo is mostly docs, with a few minimal code examples. Read the [README](RE
 - `graphify-out/`: local knowledge graph, git-ignored. Build it once per worktree, see [Graphify](stacks/graphify.md)
 - `.agents/skills/`: agent skills, listed in its [README](.agents/skills/README.md)
 - `.claude/`: symlink to `.agents/` for Claude Code, which reads `.claude/`. Edit files in `.agents/` only
+- `.agents/settings.json`: Claude Code settings, not a shared agent format. Its hooks use `$CLAUDE_PROJECT_DIR`, an env var that Claude Code sets, so the `CLAUDE_` name is expected. Other agents ignore this file
 - `.agents/<pack>/`: skill packs from other people (`mattpocock`, `addyosmani`, `egm`, `pstack`). All four are Git submodules, so run `git clone --recurse-submodules`. Notes for each pack live in `stacks/`
 
 ## Pick a workflow
