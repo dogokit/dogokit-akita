@@ -23,7 +23,7 @@ Vite+ runs format, lint and type checks with one command, `vp check`. Its config
 | `format`      | Formats the files with Oxfmt through Vite+ and saves them | To fix formatting only              |
 | `lint`        | Lints with Oxlint through Vite+. Warnings fail too        | To see lint problems only           |
 | `lint:md`     | Lints every Markdown file with markdownlint               | Inside `check`                      |
-| `check:links` | Checks links in the Markdown files in the root folder     | By hand, since it needs the network |
+| `check:links` | Checks links in every Markdown file, except `.agents`     | By hand, since it needs the network |
 
 `check` stops at the first failing step. To see every problem from one tool, run that tool alone, such as `vp run lint`
 
@@ -88,6 +88,12 @@ This script checks the file only. It does not start anything. Use real values on
 | `deps:upgrade`  | Upgrades dependencies to new versions, including major ones      |
 | `deps:ui`       | Runs the shadcn CLI, such as `vp run deps:ui add component-name` |
 
+## App
+
+| Script | What it does                                       |
+| ------ | -------------------------------------------------- |
+| `dev`  | Starts the dev server of the web app in `apps/web` |
+
 ## Placeholder tests
 
 `test`, `test:unit` and `test:e2e` only print a message for now. They do not run any tests yet.
@@ -96,5 +102,5 @@ This script checks the file only. It does not start anything. Use real values on
 
 Some guides mention these scripts. This repo does not define them yet. Add them to your app's `package.json` when you need them:
 
-- `dev`, `build` and `start`, for the app itself
+- `build` and `start`, for the app itself
 - `db:migrate`, `db:seed`, `db:generate` and other `db:*` scripts, for Prisma

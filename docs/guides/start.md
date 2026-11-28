@@ -187,13 +187,13 @@ vp run db:seed
 Check if the build is fine. This als be used to build the app for production.
 
 ```sh
-vp run build
+vp run @dogokit/web#build
 ```
 
-Then try to run the app in production mode:
+Then try to run the built app:
 
 ```sh
-vp run start
+vp run @dogokit/web#preview
 ```
 
 Then pick a host to deploy it to, such as:
