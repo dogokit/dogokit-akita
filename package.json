@@ -34,6 +34,7 @@
     "infra:server:config": "API_ENV_FILE=.env.example docker compose --env-file .env.example -f docker-compose.server.yml config --quiet"
   },
   "devDependencies": {
+    "@shadcn/lint": "^0.2.5",
     "@types/bun": "1.4.5",
     "linkinator": "^8.1.0",
     "markdownlint": "^0.42.2",

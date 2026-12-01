@@ -12,6 +12,7 @@ Build your component library. shadcn/ui is a beautifully designed components tha
 Links:
 
 - [shadcn/ui](https://ui.shadcn.com)
+- [`@shadcn/lint`](https://github.com/shadcn-ui/lint): linter for Tailwind v4 projects, with ESLint and Oxlint support. It does not need shadcn/ui
 
 Complementaries:
 
