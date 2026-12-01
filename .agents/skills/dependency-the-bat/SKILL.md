@@ -54,3 +54,7 @@ Say in a short list:
 - The versions now on `main`
 - The checks result
 - Anything left open, and why
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

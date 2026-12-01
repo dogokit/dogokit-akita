@@ -114,3 +114,7 @@ Diagram: add one under `## Proposal`, with a `### Approach` heading, when the ch
 ## Report
 
 Give the PR URL, the title, the base, and the assignee. Add one line for anything that failed or was skipped.
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

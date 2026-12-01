@@ -88,3 +88,7 @@ Say in a few short lines:
 - Stacked PR has conflicts with `main` after the move: report it, and point to [`address-the-elephant`](../address-the-elephant/SKILL.md). Do not fix it here
 - PR body has no Description section: use the PR title as the one-line description
 - Merge commit or rebase asked: use `--merge` or `--rebase` and say so. A merge commit keeps every PR commit in history. A rebase may fail the fast-forward pull of stacked branches, so report that Stacked branches then need a fast-forward pull, which may fail. Report that
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)
