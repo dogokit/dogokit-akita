@@ -74,3 +74,7 @@ Bad: `update files`, `Fixed bug.`, `wip`, `feat: Add Login Page`, `feat: add log
 - Generated files (lockfiles, snapshots): commit with the change that caused them
 - No changes: say so, no empty commit
 - Unclear intent: ask one short question
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

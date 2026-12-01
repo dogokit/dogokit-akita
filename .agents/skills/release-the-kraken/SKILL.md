@@ -110,3 +110,7 @@ Final message, in this order:
 - CI state from `gh pr checks`
 - One line for anything that failed or was skipped
 - Next step: review, then [`good-merge`](../good-merge/SKILL.md) after approval
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

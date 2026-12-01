@@ -176,3 +176,7 @@ No commit messages or SHAs in the summary.
 - No formatter or `lint --fix` on existing files. Revert unrelated formatter hunks
 - `git diff` must match only the threads you addressed before you commit
 - Never approve or merge. Run focused tests locally; CI runs the full suite
+
+## Self-learning
+
+When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

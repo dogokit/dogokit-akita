@@ -61,3 +61,4 @@ Do not update for:
 <!-- Add newest last: YYYY-MM-DD | skill | change | evidence -->
 
 2026-11-30 | self-learning-skill | Added the protocol, adapted from a company setup | User request in session
+2026-12-01 | good-commit, good-pr, good-merge, address-the-elephant, release-the-kraken, dependency-the-bat | Added the Self-learning hook | User request in session
