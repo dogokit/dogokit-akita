@@ -136,7 +136,10 @@ The main defaults.
 ### Default Application Stack
 
 - Language: [TypeScript](stacks/typescript.md) + [JavaScript](stacks/javascript.md) + [HTML](stacks/html.md) + [CSS](stacks/css.md)
-- Runtime & Package Manager: [Bun](stacks/bun.md)
+- Language Runtime: [Bun](stacks/bun.md) / [Node.js](stacks/nodejs.md) / [Bend](stacks/bend-lang.md)
+- Runtime Version Manager: [Vite+](stacks/vite-plus.md) (`vp env`)
+- Package Manager: [Bun](stacks/bun.md) / [npm](stacks/npm.md) / [pnpm](stacks/pnpm.md)
+- VCS/SCM: [Git](stacks/git.md)
 - Toolchain: [Vite+](stacks/vite-plus.md), one `vp` CLI and one `vite.config.ts`
 - Format and Lint: [Oxfmt](stacks/oxfmt.md) + [Oxlint](stacks/oxc.md), through Vite+
 - Bundler: [Vite](stacks/vite.md)
@@ -219,8 +222,6 @@ The main defaults.
 
 ### Optional: Workflow and Features
 
-- VCS/SCM: [Git](stacks/git.md)
-- Runtime: [Node.js](stacks/nodejs.md) / [Deno](stacks/deno.md)
 - Format and Lint: [Oxc/Oxlint](stacks/oxc.md) / [Ultracite](stacks/ultracite.md) / [Prettier](stacks/prettier.md) / [Biome](stacks/biome.md)
 - Bundler: [Turbopack](stacks/turbopack.md)
 - Monorepo: [moonrepo](stacks/moonrepo.md) with [Changesets](stacks/changesets.md)
@@ -316,6 +317,7 @@ The main defaults.
 - [UI Components](docs/guides/ui-components.md)
 - [UI Component Library](docs/guides/ui-component-library.md)
 - [UI Animations](docs/guides/ui-animations.md)
+- [Good Software](docs/guides/good-software.md)
 - [AI Agent Skills](.agents/skills/README.md)
 
 ## Contribute
