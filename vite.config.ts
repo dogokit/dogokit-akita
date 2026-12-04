@@ -1,4 +1,5 @@
-import { defineConfig } from "vite-plus"
+import landmines from "@interfere/landmines/configs/recommended.json" with { type: "json" }
+import { defineConfig, type UserConfig } from "vite-plus"
 
 export default defineConfig({
   fmt: {
@@ -54,6 +55,7 @@ export default defineConfig({
       typeAware: true,
       typeCheck: true,
     },
+    extends: [landmines as NonNullable<UserConfig["lint"]>],
     jsPlugins: [
       {
         name: "vite-plus",
