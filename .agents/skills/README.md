@@ -18,6 +18,7 @@ AI agent skills live primarily in [`.agents/skills`](.). For others, can just us
 - [db-the-bee](db-the-bee/SKILL.md): print safe, copy-paste SQL for a person to run
 - [create-private-skill](create-private-skill/SKILL.md): write a skill that git ignores, in the main checkout only
 - [self-learning-skill](self-learning-skill/SKILL.md): let a skill update its own `SKILL.md` when a run shows a lasting change to how it must work
+- [feature-flag-check](feature-flag-check/SKILL.md): check code, reports and plans with each feature flag on and off, shared by the workflow skills
 - [migrate-to-oxc](migrate-to-oxc/SKILL.md): move another repo from Biome, Prettier or ESLint to Oxc (not for repos on Vite+)
 - [migrate-to-vite-plus](migrate-to-vite-plus/SKILL.md): move a repo to Vite+ and `vp`, and swap its Bun, Node, npm or pnpm commands for `vp` (run migrate-to-oxc first when the repo still has Biome, Prettier or ESLint)
 

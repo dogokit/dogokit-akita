@@ -37,6 +37,10 @@ Always include the core sections from [template.md](template.md). Add only the o
 5. Run the cut pass, then the self-check
 6. Save where the user asks. Default: `docs/technical-design/[<domain>/]tdd-<slug>.md`
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Plain-language rules
 
 These build on `human-friendly`.
