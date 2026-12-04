@@ -177,6 +177,10 @@ No commit messages or SHAs in the summary.
 - `git diff` must match only the threads you addressed before you commit
 - Never approve or merge. Run focused tests locally; CI runs the full suite
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Self-learning
 
 When a run shows a significant, lasting change to how this skill must work, update this file. Follow [`self-learning-skill`](../self-learning-skill/SKILL.md)

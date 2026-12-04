@@ -228,6 +228,10 @@ gh api repos/{owner}/{repo}/pulls/{number}/comments \
 
 End with the review URL, the count of inline comments, the compact findings table, and a pointer to `address-the-elephant` for the author.
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Docs-only PRs
 
 - Do not claim tests, type checks or lint passed. They do not apply

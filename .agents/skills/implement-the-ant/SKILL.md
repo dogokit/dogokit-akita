@@ -95,6 +95,10 @@ Diagram rules: pick the type that fits (`flowchart TD`, `sequenceDiagram`, `stat
 6. Docs and config. When behaviour, a contract, a config value, or an env variable changes, update the doc that describes it (for example `.env.example`, `README.md`, or the TDD), or note the gap in the handoff
 7. Verify. Run the smallest meaningful checks: focused tests and a type check of touched code. Say which acceptance criteria still need manual or post-deploy proof
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Review-ready patterns
 
 ### No slop
@@ -164,6 +168,7 @@ Diagram rules: pick the type that fits (`flowchart TD`, `sequenceDiagram`, `stat
 - [ ] Each new query has its index named
 - [ ] Seed data covers what tests and QA need, or the gap is noted
 - [ ] Docs and env examples match the new behaviour
+- [ ] Each feature flag on the path checked on and off, or none on the path
 - [ ] `git diff` has no formatting-only hunks
 
 ## Hand off

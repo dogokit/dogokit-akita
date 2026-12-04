@@ -133,6 +133,10 @@ For Slice and Backlog, add one `flowchart TD` dependency diagram, with one node 
 
 For an issue that adds or changes a database query, add under Notes: each query, the index it uses (or a reason it needs none), and that the PR will show `EXPLAIN` output for it. Write "No new or changed queries" when that is true.
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Writing conventions
 
 - Cite design doc sections by number and title ("section 6.5 Data model"), never a bare `§6.5`

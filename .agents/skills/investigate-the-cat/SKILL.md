@@ -89,6 +89,10 @@ For an incident or mixed (A), pick one primary cause, and note secondary factors
 8. Docs gap. Behaviour matches the docs, but the docs or messages are unclear
 9. Change scope. Behaviour is correct, and the ask is for something new
 
+## Feature flags
+
+When the work touches code behind a feature flag, check it with the flag on and off. Follow [`feature-flag-check`](../feature-flag-check/SKILL.md)
+
 ## Visualize the path
 
 Every verdict gets one Mermaid diagram of the path from trigger to outcome, with the stop point marked. Default to `flowchart TD`. Use `stateDiagram-v2` when the answer is a status that did not move. Draw only steps the code or docs show. A pure clarification with no flow gets one line saying why there is no diagram.
