@@ -15,6 +15,7 @@ Add an entry to this repo. Most entries are a new stack note. Read [`human-frien
 - One PR per request. Several entries in one request go in one PR, one commit per entry
 - Never overwrite an existing entry. If the file exists, update it only when the user asks, else stop and say so
 - Do not invent facts. When the user supplies the content (pasted text, screenshots, a link), that is the source: keep its wording close, credit the author and source in one line, and skip the web check. Otherwise check the official site or repo for the name, links, package name and version. Use WebSearch, or the `web-fetch` agent when no fetch tool is at hand. Say so when you cannot verify one
+- Get the most facts with the fewest reads. Check `llms.txt` on the official site first (for example `https://example.com/llms.txt`). It lists each page under `##` section headings, with a link and a one-line summary. Pick the sections and links you need from it. Fetch those pages only. Do not fetch the site's HTML home page or read a whole page when a section heading gives you the answer. Fall back to the HTML only when there is no `llms.txt`, and say so in the report
 - Keep each note short and plain. Match the shape of the notes next to it
 - Never touch app code. The only code in this repo is `index.ts`
 - Do not add a note to the README unless the user asked for it or the gate below passes
