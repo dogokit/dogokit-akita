@@ -36,11 +36,15 @@ Rules:
 - Do not copy a pack's rules into this file. Link to the pack instead
 - When an agent repeats a mistake, fix our own skill or this file, not the vendored copy
 
-## Worktrees by default
+## Always branch and PR
 
-This repo is built for AI agents first. Each branch gets its own Git worktree in `.agents/worktrees/`, so several agents can work side by side without touching the main checkout. Many of our skills, like `good-pr` and `add`, create a worktree for you
+Changes go on a branch, never on `main`. Each branch gets its own Git worktree in `.agents/worktrees/`, so several agents can work side by side without touching the main checkout.
 
-This is a default, not a rule. If you work alone, or your tool has a better way, a plain branch in one checkout is fine
+When a new request comes in and the session is still on `main`:
+
+1. Create the worktree and branch first, following step 1 of the [`good-pr` skill](.agents/skills/good-pr/SKILL.md)
+2. Make the changes and commit them in that worktree
+3. Open the PR with the [`good-pr` skill](.agents/skills/good-pr/SKILL.md). This request counts as the user asking for the PR
 
 ## Before you finish
 
@@ -54,4 +58,4 @@ This is a default, not a rule. If you work alone, or your tool has a better way,
 - Write short, plain sentences. Use the `human-friendly` skill for user-facing text
 - Commits follow Conventional Commits (`good-commit` skill)
 - For branches and PRs, follow [CONTRIBUTING](.github/CONTRIBUTING.md) and the `good-pr` skill
-- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.agents/worktrees/` and move the session into it. See [Worktrees by default](#worktrees-by-default) and step 1 of the [`good-pr` skill](.agents/skills/good-pr/SKILL.md)
+- Agent sessions never switch branches in the main checkout. To start a branch or check out a PR, make a new worktree in `.agents/worktrees/` and move the session into it. See [Always branch and PR](#always-branch-and-pr) and step 1 of the [`good-pr` skill](.agents/skills/good-pr/SKILL.md)
